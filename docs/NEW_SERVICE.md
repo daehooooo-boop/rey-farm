@@ -15,6 +15,7 @@ Rey.K(김대호)의 새 서비스를 시작할 때 따르는 기본 순서예요
 | 배포 | Vercel Hobby, GitHub 연결로 자동 배포, 함수 리전 `icn1`(서울) |
 | 주소 | `https://<이름>.reyfarm.app` (기본 주소 `<이름>-farm.vercel.app`도 유지) |
 | 방문 분석 | Vercel Web Analytics (`@vercel/analytics/next`의 `<Analytics />`) |
+| 푸터 저작권 | `© 2026 reyFarm`, 링크 `https://reyfarm.app` |
 | 검색·AI·광고 | [SEO_GEO_ADSENSE.md](SEO_GEO_ADSENSE.md) (메타·OG·sitemap·JSON-LD·llms.txt·/about·/privacy) |
 | 폰트 | Pretendard (`pretendard` 패키지) |
 | 아이콘 | `src/app/icon.svg` + `src/app/apple-icon.png`(180×180) |
@@ -199,10 +200,19 @@ export const SITE = {
   description: "<설명>",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://<id>.reyfarm.app",
   creator: { name: "Rey.K", url: "https://reyfarm.app" },
+  copyright: "© 2026 reyFarm",
 } as const;
 ```
 
-푸터 등에 만든 사람 크레딧을 넣는다면 링크는 `https://reyfarm.app`으로 해요.
+### 푸터 저작권 표기
+
+모든 서비스 푸터에는 저작권을 **`© 2026 reyFarm`** 한 가지로 적고, 이 글자에 `https://reyfarm.app` 링크를 걸어요. 서비스 이름이나 `Rey.K`로 따로 쓰지 않아요. 영어 화면에서도 같은 글자를 써요.
+
+```tsx
+<footer>
+  <a href={SITE.creator.url}>{SITE.copyright}</a>
+</footer>
+```
 
 ---
 
@@ -322,6 +332,7 @@ npm run dev / npm run lint / npm test / npm run build
 
 - [ ] `npm run lint`, `npm test`, `npm run build` 통과
 - [ ] `<Analytics />` 들어감 (개인 정보가 URL에 실리면 쿼리·해시 제거)
+- [ ] 푸터에 `© 2026 reyFarm` (링크 `https://reyfarm.app`)
 - [ ] `icon.svg`, `apple-icon.png`, 제목·설명·OG 메타데이터
 - [ ] [SEO_GEO_ADSENSE.md](SEO_GEO_ADSENSE.md) 7장 체크리스트 (robots·sitemap·JSON-LD·llms.txt·/about·/privacy·허브 링크)
 - [ ] `.env.example`, `README.md`, `CLAUDE.md` 작성
