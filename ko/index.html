@@ -141,7 +141,7 @@ a.pill:hover{background:var(--pill-hover)}
   </section>
 
   <footer class="foot"><time id="clock"></time><span id="where">저는 대한민국 서울에 있어요.</span></footer>
-  <div class="legal"><p id="notice">서비스 이름과 설명에 나오는 코스트코, 유니클로 등의 상표는 각 회사의 것이에요. reyfarm의 서비스는 해당 회사와 제휴하지 않은 개인 프로젝트이고, 공개된 정보를 모아 보여 줘요.</p><p><a id="privacy" href="/privacy/">개인정보처리방침 · 고지</a> · <span id="copyright">© 2026 Rey.K</span></p></div>
+  <div class="legal"><p id="notice">서비스 이름과 설명에 나오는 코스트코, 유니클로 등의 상표는 각 회사의 것이에요. reyfarm의 서비스는 해당 회사와 제휴하지 않은 개인 프로젝트이고, 공개된 정보를 모아 보여 줘요.</p><p><a id="privacy" href="/privacy/">개인정보처리방침 · 고지</a> · <span id="copyright">© 2026 reyFarm</span></p></div>
 </main>
 
 <script>
@@ -277,7 +277,7 @@ function render(){
   $("where").textContent = t.where;
   $("notice").textContent = t.notice;
   $("privacy").textContent = t.privacy;
-  $("copyright").textContent = `© ${COMMON.updated.slice(0, 4)} ${COMMON.brand}`;
+  $("copyright").textContent = `© ${COMMON.updated.slice(0, 4)} ${COMMON.farm}`;
   $("h-folio").textContent = t.hFolio;
   $("folio").textContent = t.folio;
   $("folio").href = COMMON.portfolio;

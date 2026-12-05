@@ -140,7 +140,7 @@ a.pill:hover{background:var(--pill-hover)}
   </section>
 
   <footer class="foot"><time id="clock"></time><span id="where">I'm in Seoul, South Korea.</span></footer>
-  <div class="legal"><p id="notice">Costco, Uniqlo and other brand names mentioned here belong to their owners. reyfarm services are independent personal projects, not affiliated with those companies, and show publicly available information.</p><p><a id="privacy" href="/privacy/">Privacy &amp; notices</a> · <span id="copyright">© 2026 Rey.K</span></p></div>
+  <div class="legal"><p id="notice">Costco, Uniqlo and other brand names mentioned here belong to their owners. reyfarm services are independent personal projects, not affiliated with those companies, and show publicly available information.</p><p><a id="privacy" href="/privacy/">Privacy &amp; notices</a> · <span id="copyright">© 2026 reyFarm</span></p></div>
 </main>
 
 <script>
@@ -276,7 +276,7 @@ function render(){
   $("where").textContent = t.where;
   $("notice").textContent = t.notice;
   $("privacy").textContent = t.privacy;
-  $("copyright").textContent = `© ${COMMON.updated.slice(0, 4)} ${COMMON.brand}`;
+  $("copyright").textContent = `© ${COMMON.updated.slice(0, 4)} ${COMMON.farm}`;
   $("h-folio").textContent = t.hFolio;
   $("folio").textContent = t.folio;
   $("folio").href = COMMON.portfolio;
