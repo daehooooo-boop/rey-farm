@@ -89,9 +89,6 @@ a.pill:hover{background:var(--pill-hover)}
 .copy{font:inherit;font-size:12px;background:var(--pill);border:0;border-radius:999px;padding:4px 10px;color:var(--fg);cursor:pointer}
 .copy:hover{background:var(--pill-hover)}
 .sub{color:var(--sub)}
-.hero{padding:0 20px;display:flex;flex-direction:column;gap:2px}
-.hero h1{font-size:26px;font-weight:600;line-height:1.3;letter-spacing:-.01em}
-.hero p{color:var(--sub)}
 .body strong{font-weight:600}
 .foot{padding:0 20px;color:var(--sub);display:flex;gap:10px;align-items:baseline}
 .foot time{color:var(--fg);font-variant-numeric:tabular-nums}
@@ -108,14 +105,13 @@ a.pill:hover{background:var(--pill-hover)}
 <body>
 <main class="wrap">
   <header class="top">
-    <div class="who"><strong id="brand">Rey.K</strong><span id="updated">Updated 2026-12-05</span></div>
+    <div class="who"><strong id="brand">reyFarm</strong><span id="tagline">Cultivating Ideas. Growing Value.</span><span id="updated">Updated 2026-12-05</span></div>
     <div class="ctrl"><div class="lang" role="group" aria-label="Language">
       <button id="lang-ko" type="button" aria-pressed="false">KOR</button>
       <button id="lang-en" type="button" aria-pressed="true">ENG</button>
     </div>
     <button id="theme" class="dot" type="button" aria-pressed="false" aria-label="Dark mode" title="Dark mode"></button></div>
   </header>
-  <section class="hero" aria-labelledby="hero-title"><p id="hero-brand">reyFarm</p><h1 id="hero-title">Digital Farmer</h1><p id="hero-tag">Cultivating Ideas. Growing Value.</p></section>
   <section class="body" id="intro"><p>When I spot a new possibility, I plant it as a seed. I plan, design and build so it can grow into a real service, then watch how people use it and tend it in a better direction.</p><p>For nearly 25 years I created brands, digital products and user experiences at Naver, Kakao and in financial services, connecting business with people and turning new possibilities into reality through design. Now I'm using that experience to cultivate a digital farm of my own.</p><p>I plant all kinds of ideas, build and launch the services myself, and let real users' reactions show me what has potential. Some I grow bigger, some stay behind as lessons for the next attempt, and new crops keep going into the ground.</p><p>To me, good farming isn't about harvesting as much as possible. It's about making things people enjoy using, things that add a little joy and value to everyday life. A farm also needs a harvest to keep going, so I want a cycle where happy customers make the business sustainable, and that value becomes the seed of the next challenge.</p><p><strong>reyFarm is a digital farm where those thoughts turn into action.</strong> I'm still clearing new ground and planting seeds.</p><p>Someone who doesn't stop at thinking, but plants, tends and grows. <strong>I'm a digital farmer.</strong></p></section>
 
   <section class="sec">
@@ -144,7 +140,7 @@ a.pill:hover{background:var(--pill-hover)}
   </section>
 
   <footer class="foot"><time id="clock"></time><span id="where">I'm in Seoul, South Korea.</span></footer>
-  <div class="legal"><p id="notice">Costco, Uniqlo and other brand names mentioned here belong to their owners. reyfarm services are independent personal projects, not affiliated with those companies, and show publicly available information.</p><p><a id="privacy" href="/privacy/">Privacy &amp; notices</a> · <span id="copyright">© 2026 Rey.K</span></p></div>
+  <div class="legal"><p id="notice">Costco, Uniqlo and other brand names mentioned here belong to their owners. reyfarm services are independent personal projects, not affiliated with those companies, and show publicly available information.</p><p><a id="privacy" href="/privacy/">Privacy &amp; notices</a> · <span id="copyright">© 2026 reyFarm</span></p></div>
 </main>
 
 <script>
@@ -252,11 +248,9 @@ function render(){
   const t = TEXT[lang];
   document.documentElement.lang = lang;
   document.title = t.metaTitle;
-  $("brand").textContent = COMMON.brand;
+  $("brand").textContent = COMMON.farm;
+  $("tagline").textContent = COMMON.tagline;
   $("updated").textContent = t.updated(COMMON.updated);
-  $("hero-brand").textContent = COMMON.farm;
-  $("hero-title").textContent = COMMON.role;
-  $("hero-tag").textContent = COMMON.tagline;
   $("lang-ko").setAttribute("aria-pressed", lang === "ko");
   $("lang-en").setAttribute("aria-pressed", lang === "en");
   $("intro").innerHTML = t.intro.map(p => `<p>${linkify(p)}</p>`).join("");
@@ -282,7 +276,7 @@ function render(){
   $("where").textContent = t.where;
   $("notice").textContent = t.notice;
   $("privacy").textContent = t.privacy;
-  $("copyright").textContent = `© ${COMMON.updated.slice(0, 4)} ${COMMON.brand}`;
+  $("copyright").textContent = `© ${COMMON.updated.slice(0, 4)} ${COMMON.farm}`;
   $("h-folio").textContent = t.hFolio;
   $("folio").textContent = t.folio;
   $("folio").href = COMMON.portfolio;
