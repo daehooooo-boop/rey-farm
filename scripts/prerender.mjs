@@ -194,8 +194,6 @@ ${COMMON.tagline}
 
 ${ko.intro.map(plain).join("\n\n")}
 
-${ko.about.map(plain).join("\n\n")}
-
 ## 서비스 (Services)
 ${live.map((s) => `- [${ko.services[s.id].name} (${en.services[s.id].name})](${s.url}): ${ko.services[s.id].desc} / ${en.services[s.id].desc}`).join("\n")}
 
