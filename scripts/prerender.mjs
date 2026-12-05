@@ -56,7 +56,7 @@ for (const lang of Object.keys(LANGS)) {
 const { COMMON, TEXT } = data;
 const SITE = COMMON.site;
 const live = COMMON.services.filter((s) => s.url);
-const plain = (s) => s.replace(/\{\w+:([^}]+)\}/g, "$1");
+const plain = (s) => s.replace(/\*\*(.+?)\*\*/g, "$1").replace(/\{\w+:([^}]+)\}/g, "$1");
 
 function jsonLd(lang) {
   const t = TEXT[lang];
@@ -67,7 +67,8 @@ function jsonLd(lang) {
         "@type": "WebSite",
         "@id": `${SITE}/#website`,
         url: `${SITE}/`,
-        name: "reyfarm",
+        name: "reyFarm",
+        slogan: COMMON.tagline,
         alternateName: "Rey.K",
         inLanguage: ["en", "ko"],
         publisher: { "@id": `${SITE}/#person` },
@@ -128,7 +129,7 @@ function seoHead(lang) {
     `<link rel="alternate" hreflang="ko" href="${SITE}/ko/">`,
     `<link rel="alternate" hreflang="x-default" href="${SITE}/">`,
     `<meta property="og:type" content="website">`,
-    `<meta property="og:site_name" content="reyfarm">`,
+    `<meta property="og:site_name" content="reyFarm">`,
     `<meta property="og:title" content="${esc(t.metaTitle)}">`,
     `<meta property="og:description" content="${esc(t.metaDesc)}">`,
     `<meta property="og:url" content="${url}">`,
@@ -184,14 +185,16 @@ ${urls.map((u) => `  <url>\n    <loc>${u.loc}</loc>\n    <lastmod>${COMMON.updat
 const ko = TEXT.ko, en = TEXT.en;
 writeFileSync(
   join(ROOT, "llms.txt"),
-  `# reyfarm — Rey.K (김대호 Daeho Kim)
+  `# reyFarm — ${COMMON.role} Rey.K (김대호 Daeho Kim)
+
+${COMMON.tagline}
 
 > ${ko.metaDesc}
 > ${en.metaDesc}
 
 ${ko.intro.map(plain).join("\n\n")}
 
-${ko.about.join(" ")}
+${ko.about.map(plain).join("\n\n")}
 
 ## 서비스 (Services)
 ${live.map((s) => `- [${ko.services[s.id].name} (${en.services[s.id].name})](${s.url}): ${ko.services[s.id].desc} / ${en.services[s.id].desc}`).join("\n")}
@@ -226,8 +229,8 @@ await ogPage.setContent(`<!doctype html><html><head><meta charset="utf-8"><style
   .url{font-size:26px;color:rgba(0,0,0,.4)}
 </style></head><body>
   <div class="logo"><img src="data:image/svg+xml;base64,${farm}" alt=""></div>
-  <h1>Rey.K · 김대호</h1>
-  <p>일상에 작은 즐거움을 더하는 서비스를 만들어요.<br>${live.map((s) => ko.services[s.id].name).join(" · ")}</p>
+  <h1>reyFarm · Digital Farmer</h1>
+  <p>아이디어를 심고, 경험을 가꾸며, 가치를 키웁니다.<br>${live.map((s) => ko.services[s.id].name).join(" · ")}</p>
   <div class="url">reyfarm.app</div>
 </body></html>`);
 await ogPage.screenshot({ path: join(ROOT, "og.png") });
