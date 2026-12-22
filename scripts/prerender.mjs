@@ -25,7 +25,7 @@ const { chromium } = await import("playwright").catch(() =>
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SRC = join(ROOT, "index.html");
 const LANGS = { en: { path: "/", locale: "en_US" }, ko: { path: "/ko/", locale: "ko_KR" } };
-const CATEGORY = { nopo: "TravelApplication", bts: "TravelApplication", name: "EntertainmentApplication", uniggul: "ShoppingApplication", costco: "ShoppingApplication" };
+const CATEGORY = { nopo: "TravelApplication", bts: "TravelApplication", name: "EntertainmentApplication", uniggul: "ShoppingApplication", costco: "ShoppingApplication", bomb: "GameApplication" };
 
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const replaceBetween = (html, start, end, inner) => {
@@ -101,12 +101,12 @@ function jsonLd(lang) {
             "@type": "ListItem",
             position: i + 1,
             item: {
-              "@type": "WebApplication",
+              "@type": s.platform ? "MobileApplication" : "WebApplication",
               name: t.services[s.id].name,
               url: s.url,
               description: t.services[s.id].desc,
               applicationCategory: CATEGORY[s.id] ?? "UtilitiesApplication",
-              operatingSystem: "Web",
+              operatingSystem: s.platform ?? "Web",
               offers: { "@type": "Offer", price: "0", priceCurrency: "KRW" },
               creator: { "@id": `${SITE}/#person` },
             },
@@ -197,7 +197,7 @@ ${ko.intro.map(plain).join("\n\n")}
 ## 서비스 (Services)
 ${live.map((s) => `- [${ko.services[s.id].name} (${en.services[s.id].name})](${s.url}): ${ko.services[s.id].desc} / ${en.services[s.id].desc}`).join("\n")}
 
-모든 서비스는 무료 웹 서비스이고 Rey.K가 혼자 기획·디자인·개발했어요.
+모든 서비스는 Rey.K가 혼자 기획·디자인·개발했어요. 웹 서비스는 무료이고, 폭탄덤벼는 App Store에서 받는 iPhone 게임이에요.
 
 ## 페이지
 - [소개 (한국어)](${SITE}/ko/)

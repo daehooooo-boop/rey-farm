@@ -18,13 +18,14 @@ reyFarm은 그런 생각과 실행을 이어가는 디지털 농장입니다. �
 생각에 머무르지 않고 직접 심고, 가꾸고, 성장시키는 디지털 농부. 저는 디지털 농부 rey입니다.
 
 ## 서비스 (Services)
+- [폭탄덤벼 (폭탄덤벼)](https://apps.apple.com/kr/app/%ED%8F%AD%ED%83%84%EB%8D%A4%EB%B2%BC/id6844056746): 숫자 폭탄을 네모로 묶어 합이 10이 되면 펑! 2분 동안 최대한 많이 터뜨리는 iPhone 퍼즐 게임이에요. / Box number bombs that add up to 10 and watch them pop. Clear as many as you can in two minutes in this iPhone puzzle game.
 - [노포맵 (Nopo Map)](https://nopomap.reyfarm.app): 30년 넘게 한자리를 지켜 온 전국 노포 989곳을 지도에서 찾아요. / Find 989 shops across Korea that have stayed in one place for 30 years or more, on a single map.
 - [버스타 (BTS)](https://bts.reyfarm.app): 열자마자 가장 가까운 정류장의 버스 도착 시간을 보여 줘요. 정류장을 검색할 필요 없이 '지금 몇 분 남았는지'만 바로 확인할 수 있어요. / Open it and you see arrival times for the nearest bus stop. No searching for stops, just how many minutes until your bus.
 - [이름 궁합 (Name Synergy)](https://nss.reyfarm.app): 두 사람의 이름을 넣으면 발음과 구조, 의미로 본 이름 조화 지수와 둘의 짧은 이야기를 보여 줘요. / Enter two names and get a name harmony score based on sound, structure and meaning, plus a short story about the pair.
 - [유니꿀로 (Uniggul)](https://uniggul.reyfarm.app): 갖고 싶은 유니클로 상품을 저장해 두면 할인이 시작될 때 디스코드로 바로 알려 줘요. 매주 금요일에는 그 주 할인 상품을 할인율 순으로 모아 보여 줘요. / Save the Uniqlo items you want and get a Discord message the moment they go on sale. Every Friday it lists that week's deals, biggest discount first.
 - [이번 주 코스트코 (Costco This Week)](https://costco.reyfarm.app): 가려는 코스트코 지점이 오늘 문을 여는지, 다음 휴무일과 영업시간을 바로 알려 줘요. 회원권·환불·결제 이용 꿀팁도 모아 보여 줘요. / See whether your Costco Korea store is open today, its hours and its next closing day, refreshed every morning. Handy tips on membership, returns and payment, too.
 
-모든 서비스는 무료 웹 서비스이고 Rey.K가 혼자 기획·디자인·개발했어요.
+모든 서비스는 Rey.K가 혼자 기획·디자인·개발했어요. 웹 서비스는 무료이고, 폭탄덤벼는 App Store에서 받는 iPhone 게임이에요.
 
 ## 페이지
 - [소개 (한국어)](https://reyfarm.app/ko/)
