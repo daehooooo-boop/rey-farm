@@ -2,8 +2,8 @@
 
 Cultivating Ideas. Growing Value.
 
-> 디지털 농부 김대호(Rey.K)가 아이디어를 씨앗처럼 심어 직접 만들고 키우는 작은 웹 서비스 농장이에요. 노포맵, 버스타, 이름 궁합, 유니꿀로, 이번 주 코스트코를 무료로 쓸 수 있어요.
-> reyFarm is a digital farm where Korean UX designer Daeho Kim (Rey.K) plants ideas and grows them into small, free web services: Nopo Map, BTS bus arrivals, Name Synergy, Uniggul and Costco This Week.
+> 디지털 농부 김대호(Rey.K)가 아이디어를 씨앗처럼 심어 직접 만들고 키우는 작은 웹 서비스 농장이에요. 노포맵, 버스타, 이름 궁합, 유니꿀로, 이번 주 코스트코와 iPhone 게임 폭탄덤벼를 만나 보세요.
+> reyFarm is a digital farm where Korean UX designer Daeho Kim (Rey.K) plants ideas and grows them into small services: Nopo Map, BTS bus arrivals, Name Synergy, Uniggul, Costco This Week, plus the iPhone number-bomb puzzle game 폭탄덤벼.
 
 이곳은 농장에 씨앗을 심는 것처럼 디지털 농장에 씨앗(서비스)을 심고 가꾸는 일을 합니다. 심은 작물들이 실제 사용자들의 반응을 통해 가능성을 확인하는 즐거움.
 
