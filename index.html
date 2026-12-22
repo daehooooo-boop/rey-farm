@@ -61,7 +61,7 @@ h2{font:inherit}
 .body{padding:0 20px;display:flex;flex-direction:column;gap:14px}
 .top{display:flex;justify-content:space-between;align-items:flex-start;padding:0 20px}
 .who{display:flex;flex-direction:column}
-.who strong{font-weight:500}
+.who strong{font-weight:700}
 .who span{color:var(--sub)}
 .lang{display:flex;gap:2px}
 .lang button{font:inherit;color:var(--sub);background:none;border:0;cursor:pointer;padding:0 4px;border-radius:6px}
@@ -105,7 +105,7 @@ a.pill:hover{background:var(--pill-hover)}
 <body>
 <main class="wrap">
   <header class="top">
-    <div class="who"><strong id="brand">reyFarm</strong><span id="kind">Rey's Farm</span><span id="tagline">Planting ideas and growing them into services that bring a little joy to everyday life.</span><span id="updated">Updated 2026-12-22</span></div>
+    <div class="who"><strong id="brand">ReyFarm</strong><span id="updated">Updated 2026-12-22</span></div>
     <div class="ctrl"><div class="lang" role="group" aria-label="Language">
       <button id="lang-ko" type="button" aria-pressed="false">KOR</button>
       <button id="lang-en" type="button" aria-pressed="true">ENG</button>
@@ -141,7 +141,7 @@ a.pill:hover{background:var(--pill-hover)}
   </section>
 
   <footer class="foot"><time id="clock"></time><span id="where">I'm in Seoul, South Korea.</span></footer>
-  <div class="legal"><p id="notice">Costco, Uniqlo and other brand names mentioned here belong to their owners. reyfarm services are independent personal projects, not affiliated with those companies, and show publicly available information.</p><p><a id="privacy" href="/privacy/">Privacy &amp; notices</a> · <span id="copyright">© 2026 reyFarm</span></p></div>
+  <div class="legal"><p id="notice">Costco, Uniqlo and other brand names mentioned here belong to their owners. reyfarm services are independent personal projects, not affiliated with those companies, and show publicly available information.</p><p><a id="privacy" href="/privacy/">Privacy &amp; notices</a> · <span id="copyright">© 2026 ReyFarm</span></p></div>
 </main>
 
 <script>
@@ -159,7 +159,7 @@ const COMMON = {
   brand: "Rey.K",
   email: "hello@reyfarm.app",
   updated: "2026-12-22",
-  farm: "reyFarm",
+  farm: "ReyFarm",
   role: "Digital Farmer",
   tagline: "Cultivating Ideas. Growing Value.",
   site: "https://reyfarm.app",
@@ -257,8 +257,6 @@ function render(){
   document.documentElement.lang = lang;
   document.title = t.metaTitle;
   $("brand").textContent = COMMON.farm;
-  $("kind").textContent = t.kind;
-  $("tagline").textContent = t.tagline;
   $("updated").textContent = t.updated(COMMON.updated);
   $("lang-ko").setAttribute("aria-pressed", lang === "ko");
   $("lang-en").setAttribute("aria-pressed", lang === "en");
