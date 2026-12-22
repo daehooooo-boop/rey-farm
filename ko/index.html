@@ -62,7 +62,7 @@ h2{font:inherit}
 .body{padding:0 20px;display:flex;flex-direction:column;gap:14px}
 .top{display:flex;justify-content:space-between;align-items:flex-start;padding:0 20px}
 .who{display:flex;flex-direction:column}
-.who strong{font-weight:500}
+.who strong{font-weight:700}
 .who span{color:var(--sub)}
 .lang{display:flex;gap:2px}
 .lang button{font:inherit;color:var(--sub);background:none;border:0;cursor:pointer;padding:0 4px;border-radius:6px}
@@ -106,7 +106,7 @@ a.pill:hover{background:var(--pill-hover)}
 <body>
 <main class="wrap">
   <header class="top">
-    <div class="who"><strong id="brand">reyFarm</strong><span id="kind">디지털 농장</span><span id="tagline">아이디어를 심고 서비스로 만들어 일상의 즐거운 가치를 제공합니다.</span><span id="updated">Updated 2026-12-22</span></div>
+    <div class="who"><strong id="brand">ReyFarm</strong><span id="updated">Updated 2026-12-22</span></div>
     <div class="ctrl"><div class="lang" role="group" aria-label="Language">
       <button id="lang-ko" type="button" aria-pressed="true">KOR</button>
       <button id="lang-en" type="button" aria-pressed="false">ENG</button>
@@ -142,7 +142,7 @@ a.pill:hover{background:var(--pill-hover)}
   </section>
 
   <footer class="foot"><time id="clock"></time><span id="where">저는 대한민국 서울에 있어요.</span></footer>
-  <div class="legal"><p id="notice">서비스 이름과 설명에 나오는 코스트코, 유니클로 등의 상표는 각 회사의 것이에요. reyfarm의 서비스는 해당 회사와 제휴하지 않은 개인 프로젝트이고, 공개된 정보를 모아 보여 줘요.</p><p><a id="privacy" href="/privacy/">개인정보처리방침 · 고지</a> · <span id="copyright">© 2026 reyFarm</span></p></div>
+  <div class="legal"><p id="notice">서비스 이름과 설명에 나오는 코스트코, 유니클로 등의 상표는 각 회사의 것이에요. reyfarm의 서비스는 해당 회사와 제휴하지 않은 개인 프로젝트이고, 공개된 정보를 모아 보여 줘요.</p><p><a id="privacy" href="/privacy/">개인정보처리방침 · 고지</a> · <span id="copyright">© 2026 ReyFarm</span></p></div>
 </main>
 
 <script>
@@ -160,7 +160,7 @@ const COMMON = {
   brand: "Rey.K",
   email: "hello@reyfarm.app",
   updated: "2026-12-22",
-  farm: "reyFarm",
+  farm: "ReyFarm",
   role: "Digital Farmer",
   tagline: "Cultivating Ideas. Growing Value.",
   site: "https://reyfarm.app",
@@ -258,8 +258,6 @@ function render(){
   document.documentElement.lang = lang;
   document.title = t.metaTitle;
   $("brand").textContent = COMMON.farm;
-  $("kind").textContent = t.kind;
-  $("tagline").textContent = t.tagline;
   $("updated").textContent = t.updated(COMMON.updated);
   $("lang-ko").setAttribute("aria-pressed", lang === "ko");
   $("lang-en").setAttribute("aria-pressed", lang === "en");
