@@ -1,0 +1,12 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="256" height="256" fill="#FFD84D"/>
+<path d="M160 82 C172 62 186 58 198 64" stroke="#5A3B1E" stroke-width="9" stroke-linecap="round"/>
+<g transform="translate(204 58)">
+<path d="M0 -22 L5 -6 L22 0 L5 6 L0 22 L-5 6 L-22 0 L-5 -6 Z" fill="#FF6A2B"/>
+<circle r="6" fill="#FFF3B0"/>
+</g>
+<rect x="138" y="70" width="34" height="26" rx="6" transform="rotate(35 155 83)" fill="#3A3A44"/>
+<circle cx="120" cy="146" r="72" fill="#26262E"/>
+<circle cx="94" cy="118" r="16" fill="#fff" fill-opacity=".18"/>
+<text x="120" y="172" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-size="74" font-weight="800" fill="#FFD84D">10</text>
+</svg>
