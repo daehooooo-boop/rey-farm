@@ -46,7 +46,7 @@ hr{border:0;border-top:1px solid var(--rule)}
   <li><b>카메라:</b> 셔터를 누를 때 사진을 찍기 위해서만 사용합니다. 찍은 원본은 인화가 끝날 때까지 앱 안에만 보관되고, 인화 후 삭제됩니다.</li>
   <li><b>인화된 사진:</b> 앱 안에 저장되며, 이용자가 허용하면 사진 앱에 추가됩니다. 앱은 '사진 추가' 권한만 사용하며 사진 보관함의 다른 사진을 읽지 않습니다.</li>
   <li><b>알림:</b> 인화가 끝나는 시각에 기기 자체의 로컬 알림을 보냅니다. 푸시 서버를 사용하지 않습니다.</li>
-  <li><b>위치 (선택):</b> 설정에서 '인화지에 장소 적기'를 켠 경우에만, 촬영할 때 기기의 대략적인 위치로 Apple 지도 서비스에서 시·구 이름을 찾아 인화지에 적습니다. 위치 좌표는 저장하지 않으며 개발자에게 보내지 않습니다. 끄면 위치를 쓰지 않습니다.</li>
+  <li><b>위치 (선택):</b> 설정에서 '인화지에 장소 적기'를 켠 경우에만 씁니다. 촬영할 때 기기의 대략적인 위치를 Apple 지도 서비스로 보내 시·구 이름을 찾고, 그 이름을 인화지에 적습니다. 좌표는 앱에 저장하지 않습니다. 찾은 시·구 이름은 사진과 함께 기기 안에 보관되며 개발자에게 보내지 않습니다. Apple의 위치 정보 처리는 Apple 개인정보 처리방침을 따릅니다. 끄면 위치를 쓰지 않습니다.</li>
   <li><b>필름 보유 수:</b> 가지고 있는 필름 롤 수와 무료 롤 사용 기록을 기기의 키체인에 저장합니다.</li>
 </ul>
 </section>
@@ -86,7 +86,7 @@ hr{border:0;border-top:1px solid var(--rule)}
   <li><b>Camera:</b> used only to take a photo when you press the shutter. Originals stay inside the app until developed, then are deleted.</li>
   <li><b>Developed photos:</b> stored inside the app and, if you allow it, added to the Photos app. The app uses add-only access and never reads your photo library.</li>
   <li><b>Notifications:</b> local notifications scheduled on your device when your prints are ready. No push server is used.</li>
-  <li><b>Location (optional):</b> only if you turn on "Write place on prints" in Settings, the app uses your approximate location when you shoot to look up the city and district name through Apple's map service and prints it. Coordinates are never stored or sent to the developer.</li>
+  <li><b>Location (optional):</b> used only if you turn on "Write place on prints" in Settings. When you shoot, your approximate location is sent to Apple's map service to look up the city and district name, which is printed on the photo. Coordinates are not stored by the app. The place name is kept on your device with the photo and is never sent to the developer. Apple handles location data under its own privacy policy.</li>
   <li><b>Film count:</b> the number of rolls you own and your free-roll history are kept in your device's Keychain.</li>
 </ul>
 </section>
