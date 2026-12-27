@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
-<title>오늘의 폭탄판 | 폭탄덤벼</title>
+<title>친구 대결 | 폭탄덤벼</title>
 <link rel="canonical" href="https://reyfarm.app/bombgame/today/">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="하루 한 판, 모두 같은 숫자판. 2분 동안 합이 10이 되게 묶어 터뜨리고 친구와 점수를 겨뤄 보세요.">
+<meta name="description" content="친구와 똑같은 숫자판에서 2분 대결. 합이 10이 되게 묶어 터뜨리고 도전장을 보내 보세요.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://reyfarm.app/bombgame/today/">
 <meta property="og:site_name" content="폭탄덤벼">
-<meta property="og:title" content="오늘의 폭탄판">
+<meta property="og:title" content="폭탄덤벼 친구 대결">
 <meta property="og:image" content="https://reyfarm.app/bombgame/today/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta property="og:description" content="하루 한 판, 모두 같은 숫자판. 몇 점까지 가능해요?">
+<meta property="og:description" content="똑같은 숫자판에서 2분 대결. 날 이길 수 있어요?">
 <meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
@@ -92,7 +92,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #8a8a
 .foot small{display:block;font-size:13px;color:var(--sub);font-weight:600}
 .foot b{font-size:24px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 /* 앱 설치: 결과 화면에서 가장 눈에 띄는 버튼 (12-27 사용자 요청) */
-.app{display:flex;align-items:center;gap:16px;margin:18px 0 0;min-height:104px;padding:18px;border-radius:22px;background:var(--ink);color:#fff;text-decoration:none;font-size:22px;font-weight:800;letter-spacing:-.03em;line-height:1.25}
+.app{display:flex;align-items:center;gap:16px;margin:18px 0 0;min-height:104px;padding:18px;border-radius:22px;background:var(--ink);color:#fff;text-decoration:none;font-size:28px;font-weight:800;letter-spacing:-.03em;line-height:1.25}
 .app:active{transform:scale(.98)}
 .app i{flex:none;width:60px;height:60px;border-radius:14px;background:#fff;color:#000;display:grid;place-items:center}
 .app svg{width:38px;height:42px}
@@ -116,7 +116,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #8a8a
 @media(min-width:900px){#riv{font-size:20px}}
 @media(max-height:620px) and (max-width:599px){#home .stage{height:22vh}#home h1{font-size:36px}#home .lead{margin-top:8px;font-size:15px;line-height:1.4}.vs{margin-top:12px;padding:8px 16px}.vs b{font-size:24px}#home .main{margin-top:12px;min-height:54px}.fine{margin-top:8px;font-size:13px}}
 @media(max-height:560px) and (min-width:600px){#home .col{max-width:760px;display:grid;grid-template-columns:1fr 1fr;gap:0 36px;align-items:center}#home .stage{height:46vh}.fine{margin-top:8px}.vs{margin-top:10px;padding:8px 16px}
- #res .col{max-width:800px;display:grid;grid-template-columns:1fr 1fr;gap:0 40px;align-items:center}#res .big,#res .big.cta{font-size:84px}#res .app{margin-top:12px;min-height:72px;padding:12px 16px;font-size:18px}#res .app i{width:48px;height:48px}.chart .bars{height:56px}}
+ #res .col{max-width:800px;display:grid;grid-template-columns:1fr 1fr;gap:0 40px;align-items:center}#res .big,#res .big.cta{font-size:84px}#res .app{margin-top:12px;min-height:72px;padding:12px 16px;font-size:22px}#res .app i{width:48px;height:48px}.chart .bars{height:56px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <!-- 방문 통계: 도전장 주소의 # 뒤(이름·점수)는 보내지 않음 -->
@@ -146,36 +146,36 @@ const HOME_URL='https://reyfarm.app/bombgame/today/';
 const STORE='https://apps.apple.com/app/apple-store/id6844056746?pt=129940462&ct=web_daily&mt=8';
 const wa=n=>{const c=n.charCodeAt(n.length-1)-44032;return n+(c>=0&&c<11172&&c%28?'과':'와')};
 const TX={
-ko:{t:'오늘의 폭탄판',no:(n,d)=>`${n}번째 판 · ${d}`,lead:'숫자를 네모로 묶어 합이 10이면 터져요. 2분 동안 몇 개나 터뜨릴 수 있어요?',go:'2분 도전 시작',cont:'이어서 하기',try:'위 폭탄을 손으로 묶어 보세요',
- fine:'하루 한 판, 전 세계가 같은 판으로 겨뤄요.',done:'결과 다시 보기',vs:n=>`${n||'친구'}의 도전장`,old:'지난 판의 도전장이에요. 오늘 판으로 다시 겨뤄 보세요.',
+ko:{t:'친구 대결',no:(n,d)=>`${d} 오늘의 판`,lead:'친구도 똑같은 숫자판이에요. 합이 10이 되게 네모로 묶어 2분 동안 터뜨리세요.',go:'2분 대결 시작',cont:'이어서 하기',try:'위 폭탄을 손으로 묶어 보세요',
+ fine:'하루 한 판이에요. 끝나면 도전장을 보낼 수 있어요.',done:'결과 다시 보기',vs:n=>`${n||'친구'}의 도전장`,old:'지난 판의 도전장이에요. 오늘 판으로 다시 겨뤄 보세요.',
  pt:'점',up:(n,d)=>`${n}보다 +${d}`,dn:(n,d)=>`${n}보다 −${d}`,ev:n=>`${wa(n)} 동점`,fr:'친구',
  win:(n,d)=>`${n}보다 ${d}점 높아요. 이겼어요!`,lose:(n,d)=>`${n}에게 ${d}점 졌어요.`,tie:n=>`${wa(n)} 똑같은 점수예요!`,
  rank:['이제 몸이 풀렸어요','손이 빨라지고 있어요','눈썰미가 대단해요','암산왕 등장!','믿기 어려운 기록이에요'],
  t0:'시작',t1:'2분',you:'10초마다 터뜨린 폭탄',riv:n=>`검은 선은 ${n}`,name:'도전장에 쓸 이름',ph:'안 써도 돼요',send:'친구에게 도전장 보내기',img:'이미지',
  next:'다음 판까지',streak:'연속 도전',days:n=>n+'일',big:n=>`한 번에 최대 ${n}개`,
- app:'폭탄덤벼 앱 설치하고<br>게임 더 하기',app2:'App Store에서 무료',copied:'도전장을 복사했어요. 친구에게 붙여 넣으세요.',fail:'복사하지 못했어요. 다시 눌러 주세요.',
+ app:'게임 더하기',app2:'App Store에서 무료',copied:'도전장을 복사했어요. 친구에게 붙여 넣으세요.',fail:'복사하지 못했어요. 다시 눌러 주세요.',
  pic:'이미지를 길게 눌러 저장하거나 공유하세요.',picPc:'이미지를 마우스 오른쪽 버튼으로 눌러 저장하세요.',close:'닫기',snd:'소리 켜기/끄기',clear:'모두 끝! 더 만들 10이 없어요',
- share:(n,s,g,name)=>s?`오늘의 폭탄판 ${n}번째\n${name?name+' ':''}${s}점\n${g}\n같은 판에서 날 이겨 봐!`:`오늘의 폭탄판 ${n}번째\n같은 판에서 나랑 겨뤄 봐!`},
-en:{t:'Bomb Board of the Day',no:(n,d)=>`No. ${n} · ${d}`,lead:'Box numbers that add up to 10 and they blow. How many can you clear in 2 minutes?',go:'Start the 2 minutes',cont:'Continue',try:'Try it: drag a box around the bombs',
- fine:'One board a day. The same one for everyone.',done:'See your result',vs:n=>`${n||'A friend'} challenged you`,old:'That challenge was for an earlier board. Take on today’s instead.',
+ share:(n,s,g,name)=>s?`폭탄덤벼 친구 대결\n${name?name+' ':''}${s}점\n${g}\n같은 판에서 날 이겨 봐!`:`폭탄덤벼 친구 대결\n같은 판에서 나랑 겨뤄 봐!`},
+en:{t:'Friend Duel',no:(n,d)=>`Today’s board · ${d}`,lead:'Your friend gets the same board. Box numbers that add up to 10 and clear all you can in 2 minutes.',go:'Start the 2-minute duel',cont:'Continue',try:'Try it: drag a box around the bombs',
+ fine:'One duel a day. Finish it to send a challenge.',done:'See your result',vs:n=>`${n||'A friend'} challenged you`,old:'That challenge was for an earlier board. Take on today’s instead.',
  pt:'',up:(n,d)=>`+${d} ahead of ${n}`,dn:(n,d)=>`−${d} behind ${n}`,ev:n=>`Tied with ${n}`,fr:'your friend',
  win:(n,d)=>`You beat ${n} by ${d}!`,lose:(n,d)=>`${n} wins by ${d}.`,tie:n=>`A dead heat with ${n}!`,
  rank:['Nicely warmed up','Your hands are getting quick','What an eye for tens','Mental math royalty','Hard to believe'],
  t0:'Start',t1:'2 min',you:'Bombs cleared every 10 seconds',riv:n=>`Black line: ${n}`,name:'Name on your challenge',ph:'Optional',send:'Challenge a friend',img:'Image',
  next:'Next board in',streak:'Streak',days:n=>n+(n===1?' day':' days'),big:n=>`Biggest blast: ${n}`,
- app:'Install Bomb Bang<br>and keep playing',app2:'Free on the App Store',copied:'Challenge copied. Paste it to a friend.',fail:'Couldn’t copy. Please tap again.',
+ app:'Play More',app2:'Free on the App Store',copied:'Challenge copied. Paste it to a friend.',fail:'Couldn’t copy. Please tap again.',
  pic:'Press and hold the image to save or share it.',picPc:'Right-click the image to save it.',close:'Close',snd:'Sound on/off',clear:'Done! There are no 10s left',
- share:(n,s,g,name)=>s?`Bomb Board of the Day, No. ${n}\n${name?name+': ':''}${s}\n${g}\nSame board. Beat me!`:`Bomb Board of the Day, No. ${n}\nSame board for both of us. Play me!`},
-ja:{t:'今日の爆弾パネル',no:(n,d)=>`第${n}回 · ${d}`,lead:'数字を四角く囲んで、合計が10なら爆発。2分で何個消せますか？',go:'2分チャレンジ開始',cont:'続きから',try:'上の爆弾を指で囲んでみてください',
- fine:'1日1回、世界中のみんなが同じパネルに挑戦。',done:'結果を見る',vs:n=>`${n||'友だち'}からの挑戦状`,old:'前のパネルへの挑戦状です。今日のパネルで勝負しましょう。',
+ share:(n,s,g,name)=>s?`Bomb Bang Friend Duel\n${name?name+': ':''}${s}\n${g}\nSame board. Beat me!`:`Bomb Bang Friend Duel\nSame board for both of us. Play me!`},
+ja:{t:'友だち対決',no:(n,d)=>`${d} 今日のパネル`,lead:'友だちも同じパネルです。合計10になるように囲んで、2分でたくさん消しましょう。',go:'2分対決スタート',cont:'続きから',try:'上の爆弾を指で囲んでみてください',
+ fine:'対決は1日1回。終わったら挑戦状を送れます。',done:'結果を見る',vs:n=>`${n||'友だち'}からの挑戦状`,old:'前のパネルへの挑戦状です。今日のパネルで勝負しましょう。',
  pt:'点',up:(n,d)=>`${n}に +${d} リード`,dn:(n,d)=>`${n}まで −${d}`,ev:n=>`${n}と同点`,fr:'友だち',
  win:(n,d)=>`${n}に${d}点差で勝ちました！`,lose:(n,d)=>`${n}に${d}点差で負けました。`,tie:n=>`${n}と同点です！`,
  rank:['ウォーミングアップ完了','手が速くなってきました','すばらしい目のつけどころ','暗算王の登場！','信じられない記録です'],
  t0:'開始',t1:'2分',you:'10秒ごとに消した爆弾',riv:n=>`黒い線は${n}`,name:'挑戦状に書く名前',ph:'なくてもOK',send:'友だちに挑戦状を送る',img:'画像',
  next:'次のパネルまで',streak:'連続チャレンジ',days:n=>n+'日',big:n=>`一度に最大${n}個`,
- app:'ボムバンを入れて<br>もっと遊ぶ',app2:'App Storeで無料',copied:'挑戦状をコピーしました。友だちに送ってください。',fail:'コピーできませんでした。もう一度押してください。',
+ app:'もっと遊ぶ',app2:'App Storeで無料',copied:'挑戦状をコピーしました。友だちに送ってください。',fail:'コピーできませんでした。もう一度押してください。',
  pic:'画像を長押しして保存・共有できます。',picPc:'画像を右クリックして保存できます。',close:'閉じる',snd:'サウンドのオン/オフ',clear:'終了！もう10を作れません',
- share:(n,s,g,name)=>s?`今日の爆弾パネル 第${n}回\n${name?name+' ':''}${s}点\n${g}\n同じパネルで勝負しよう！`:`今日の爆弾パネル 第${n}回\n同じパネルで勝負しよう！`}};
+ share:(n,s,g,name)=>s?`ボムバン 友だち対決\n${name?name+' ':''}${s}点\n${g}\n同じパネルで勝負しよう！`:`ボムバン 友だち対決\n同じパネルで勝負しよう！`}};
 const L=(l=>TX[l]?l:'en')((navigator.language||'en').slice(0,2).toLowerCase()),T=TX[L];
 document.documentElement.lang=L;document.title=T.t;
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -378,7 +378,7 @@ function showResult(){
   <div><label class="nm"><span>${T.name}</span><input id="nmI" maxlength="10" autocomplete="off" enterkeyhint="done" placeholder="${T.ph}"></label>
   <div class="go2${andr?'':' sub'}"><button class="main" id="shB">${T.send}</button><button id="imB">${T.img}</button></div>
   <div class="foot"><div><small>${T.next}</small><b id="nx"></b></div><div><small>${T.streak}</small><b>${T.days(st.streak)}</b></div></div></div>`;
-  document.querySelector('#res .no').textContent=`${T.t} · ${T.no(S.d,dstr())}`;document.querySelector('#res .say').textContent=say[0];
+  document.querySelector('#res .no').textContent=`${T.t} · ${dstr()}`;document.querySelector('#res .say').textContent=say[0];
   $('rvT').textContent=v?T.riv(rn()):T.big(S.max);
   $('nmI').value=mem.get('name')||'';$('nmI').oninput=e=>mem.set('name',e.target.value.trim().slice(0,10));$('nmI').onkeydown=e=>{if(e.key==='Enter')e.target.blur()};
   $('shB').onclick=share;$('imB').onclick=picture;$('res').hidden=false;$('res').scrollTop=0;
