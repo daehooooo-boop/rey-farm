@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-:root{color-scheme:light;--ink:#181818;--sub:#6b6b6b;--soft:#f2f2f2;--line:#e4e4e4;--fire:#ff5a1f;--deep:#d23c06;--ok:#12a85c;
+:root{color-scheme:light;--ink:#181818;--sub:#6b6b6b;--soft:#f2f2f2;--line:#e4e4e4;
 --f:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Hiragino Sans","Noto Sans KR",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%}
@@ -31,7 +31,7 @@ button,input{font:inherit;color:inherit}
 button,.btn{border:0;border-radius:16px;min-height:56px;padding:0 22px;font-size:17px;font-weight:700;letter-spacing:-.01em;cursor:pointer;background:var(--soft);color:var(--ink);
  display:inline-flex;align-items:center;justify-content:center;text-decoration:none;transition:transform .12s,background .15s}
 button:active,.btn:active{transform:scale(.975)}
-button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--fire);outline-offset:2px}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #8a8a8a;outline-offset:2px}
 .main{background:var(--ink);color:#fff}
 @media(hover:hover){.main:hover{background:#000}button:not(.main):hover,.btn:hover{background:#e8e8e8}}
 #fx{position:fixed;inset:0;width:100%;height:100%;touch-action:none;z-index:1}
@@ -50,8 +50,8 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 #home .no{font-size:15px;font-weight:700;color:var(--sub);margin:0 0 10px;font-variant-numeric:tabular-nums}
 #home .main{margin-top:26px;min-height:62px;font-size:19px}
 .fine{margin:14px 0 0;font-size:14px;color:var(--sub);text-align:center}
-.vs{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:22px 0 0;padding:16px 18px;border-radius:16px;background:#fff1ea}
-.vs b{font-size:28px;font-weight:900;letter-spacing:-.03em;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--deep)}
+.vs{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:22px 0 0;padding:16px 18px;border-radius:16px;background:var(--soft)}
+.vs b{font-size:28px;font-weight:900;letter-spacing:-.03em;font-variant-numeric:tabular-nums;white-space:nowrap}
 .vs span{font-weight:700}
 
 /* 게임 중 */
@@ -63,7 +63,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 #hud .r{display:flex;align-items:baseline;gap:14px;margin-top:9px;height:40px;font-variant-numeric:tabular-nums}
 #sc{font-size:38px;font-weight:900;letter-spacing:-.04em;line-height:1}
 #riv{font-size:15px;font-weight:700;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#riv.up{color:var(--ok)}#riv.dn{color:var(--deep)}
+#riv.up{color:var(--ink)}#riv.dn{color:#8a8a8a}
 #tm{margin-left:auto;font-size:26px;font-weight:800;letter-spacing:-.03em;line-height:1}
 #cnt{z-index:2;position:fixed;inset:0;display:grid;place-items:center;font-size:min(46vw,46vh);font-weight:900;letter-spacing:-.06em;pointer-events:none}
 #cnt b{animation:cnt .7s cubic-bezier(.2,1.4,.4,1) both}
@@ -76,7 +76,6 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 #res .big{font-size:clamp(104px,34vw,168px);font-weight:900;letter-spacing:-.065em;line-height:.92;margin:4px 0 0 -.04em;font-variant-numeric:tabular-nums}
 #res .big small{font-size:.24em;letter-spacing:-.03em;margin-left:.1em}
 #res .say{font-size:20px;font-weight:800;letter-spacing:-.02em;margin:10px 0 0;line-height:1.35}
-#res .say.win{color:var(--ok)}#res .say.lose{color:var(--deep)}
 .chart{margin:22px 0 0}
 .chart .bars{height:84px;display:grid;grid-template-columns:repeat(12,1fr);gap:4px;align-items:end;border-bottom:2px solid var(--ink)}
 .chart .bars div{position:relative;height:100%;display:flex;align-items:flex-end}
@@ -86,16 +85,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 .nm{display:flex;align-items:center;gap:12px;margin:20px 0 10px;border-radius:14px;background:var(--soft);padding:0 16px;font-size:15px;font-weight:600;color:var(--sub)}
 .nm span{white-space:nowrap}
 .nm input{flex:1;height:48px;border:0;background:none;outline:none;font-size:16px;font-weight:700;color:var(--ink);text-align:right;user-select:text;-webkit-user-select:text}
-.nm:focus-within{outline:3px solid var(--fire)}
+.nm:focus-within{outline:3px solid #8a8a8a}
 .go2{display:grid;grid-template-columns:1fr auto;gap:10px}
 .go2 .main{min-height:62px;font-size:18px}
 .foot{display:grid;grid-template-columns:1fr 1fr;margin:20px 0 0;border-top:1px solid var(--line);padding-top:16px;gap:12px}
 .foot small{display:block;font-size:13px;color:var(--sub);font-weight:600}
 .foot b{font-size:24px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.app{display:flex;align-items:center;gap:14px;margin:18px 0 0;padding:14px 16px;border-radius:18px;background:var(--soft);color:var(--ink);text-decoration:none;font-weight:700;line-height:1.35}
-.app svg{width:40px;height:44px;flex:none}
-.app small{display:block;font-weight:500;color:var(--sub);font-size:14px}
-.app em{margin-left:auto;font-style:normal;background:var(--ink);color:#fff;border-radius:99px;padding:8px 14px;font-size:14px;white-space:nowrap}
+/* 앱 설치: 결과 화면에서 가장 눈에 띄는 버튼 (12-27 사용자 요청) */
+.app{display:flex;align-items:center;gap:16px;margin:18px 0 0;min-height:104px;padding:18px;border-radius:22px;background:var(--ink);color:#fff;text-decoration:none;font-size:22px;font-weight:800;letter-spacing:-.03em;line-height:1.25}
+.app:active{transform:scale(.98)}
+.app i{flex:none;width:60px;height:60px;border-radius:14px;background:#fff;color:#000;display:grid;place-items:center}
+.app svg{width:38px;height:42px}
+.app small{display:block;font-weight:600;font-size:14px;letter-spacing:-.01em;margin-top:4px;color:#c9c9c9}
+#res .big.cta{font-size:clamp(88px,26vw,140px)}
+.go2.sub .main{background:var(--soft);color:var(--ink)}
 #toast{position:fixed;left:50%;bottom:max(28px,env(safe-area-inset-bottom));transform:translate(-50%,30px);background:var(--ink);color:#fff;border-radius:14px;padding:13px 20px;font-weight:700;font-size:15px;opacity:0;transition:.25s;pointer-events:none;z-index:20;text-align:center;max-width:calc(100vw - 40px)}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 #pic{position:fixed;inset:0;z-index:15;background:rgba(0,0,0,.72);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px;color:#fff;text-align:center;font-weight:600}
@@ -105,7 +108,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
  #home .txt{display:grid;grid-template-columns:1fr 380px;gap:0 60px;align-items:end}
  #home .txt .act{grid-column:2;grid-row:1/4}#home .txt .main{width:100%}
  #res .col{max-width:1000px;display:grid;grid-template-columns:1fr 400px;gap:0 72px;align-items:center}
- #res .big{font-size:220px}
+ #res .big,#res .big.cta{font-size:200px}
  .chart .bars{height:120px}
 }
 @media(max-height:520px){#home .stage{height:120px}#home h1{font-size:34px}#home .lead{margin-top:6px;font-size:15px}#home .main{margin-top:12px;min-height:50px}
@@ -113,7 +116,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 @media(min-width:900px){#riv{font-size:20px}}
 @media(max-height:620px) and (max-width:599px){#home .stage{height:22vh}#home h1{font-size:36px}#home .lead{margin-top:8px;font-size:15px;line-height:1.4}.vs{margin-top:12px;padding:8px 16px}.vs b{font-size:24px}#home .main{margin-top:12px;min-height:54px}.fine{margin-top:8px;font-size:13px}}
 @media(max-height:560px) and (min-width:600px){#home .col{max-width:760px;display:grid;grid-template-columns:1fr 1fr;gap:0 36px;align-items:center}#home .stage{height:46vh}.fine{margin-top:8px}.vs{margin-top:10px;padding:8px 16px}
- #res .col{max-width:800px;display:grid;grid-template-columns:1fr 1fr;gap:0 40px;align-items:center}#res .big{font-size:110px}.chart .bars{height:56px}}
+ #res .col{max-width:800px;display:grid;grid-template-columns:1fr 1fr;gap:0 40px;align-items:center}#res .big,#res .big.cta{font-size:84px}#res .app{margin-top:12px;min-height:72px;padding:12px 16px;font-size:18px}#res .app i{width:48px;height:48px}.chart .bars{height:56px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <!-- 방문 통계: 도전장 주소의 # 뒤(이름·점수)는 보내지 않음 -->
@@ -150,9 +153,9 @@ ko:{t:'오늘의 폭탄판',no:(n,d)=>`${n}번째 판 · ${d}`,lead:'숫자를 �
  rank:['이제 몸이 풀렸어요','손이 빨라지고 있어요','눈썰미가 대단해요','암산왕 등장!','믿기 어려운 기록이에요'],
  t0:'시작',t1:'2분',you:'10초마다 터뜨린 폭탄',riv:n=>`검은 선은 ${n}`,name:'도전장에 쓸 이름',ph:'안 써도 돼요',send:'친구에게 도전장 보내기',img:'이미지',
  next:'다음 판까지',streak:'연속 도전',days:n=>n+'일',big:n=>`한 번에 최대 ${n}개`,
- app:'매일 한 판으로 부족하다면',app2:'아이폰 앱 폭탄덤벼에서 계속하기',get:'받기',copied:'도전장을 복사했어요. 친구에게 붙여 넣으세요.',fail:'복사하지 못했어요. 다시 눌러 주세요.',
+ app:'폭탄덤벼 앱 설치하고<br>게임 더 하기',app2:'App Store에서 무료',copied:'도전장을 복사했어요. 친구에게 붙여 넣으세요.',fail:'복사하지 못했어요. 다시 눌러 주세요.',
  pic:'이미지를 길게 눌러 저장하거나 공유하세요.',picPc:'이미지를 마우스 오른쪽 버튼으로 눌러 저장하세요.',close:'닫기',snd:'소리 켜기/끄기',clear:'모두 끝! 더 만들 10이 없어요',
- share:(n,s,g,name)=>`오늘의 폭탄판 ${n}번째\n${name?name+' ':''}${s}점\n${g}\n같은 판에서 날 이겨 봐!`},
+ share:(n,s,g,name)=>s?`오늘의 폭탄판 ${n}번째\n${name?name+' ':''}${s}점\n${g}\n같은 판에서 날 이겨 봐!`:`오늘의 폭탄판 ${n}번째\n같은 판에서 나랑 겨뤄 봐!`},
 en:{t:'Bomb Board of the Day',no:(n,d)=>`No. ${n} · ${d}`,lead:'Box numbers that add up to 10 and they blow. How many can you clear in 2 minutes?',go:'Start the 2 minutes',cont:'Continue',try:'Try it: drag a box around the bombs',
  fine:'One board a day. The same one for everyone.',done:'See your result',vs:n=>`${n||'A friend'} challenged you`,old:'That challenge was for an earlier board. Take on today’s instead.',
  pt:'',up:(n,d)=>`+${d} ahead of ${n}`,dn:(n,d)=>`−${d} behind ${n}`,ev:n=>`Tied with ${n}`,fr:'your friend',
@@ -160,9 +163,9 @@ en:{t:'Bomb Board of the Day',no:(n,d)=>`No. ${n} · ${d}`,lead:'Box numbers tha
  rank:['Nicely warmed up','Your hands are getting quick','What an eye for tens','Mental math royalty','Hard to believe'],
  t0:'Start',t1:'2 min',you:'Bombs cleared every 10 seconds',riv:n=>`Black line: ${n}`,name:'Name on your challenge',ph:'Optional',send:'Challenge a friend',img:'Image',
  next:'Next board in',streak:'Streak',days:n=>n+(n===1?' day':' days'),big:n=>`Biggest blast: ${n}`,
- app:'One a day not enough?',app2:'Keep going in Bomb Bang for iPhone',get:'Get',copied:'Challenge copied. Paste it to a friend.',fail:'Couldn’t copy. Please tap again.',
+ app:'Install Bomb Bang<br>and keep playing',app2:'Free on the App Store',copied:'Challenge copied. Paste it to a friend.',fail:'Couldn’t copy. Please tap again.',
  pic:'Press and hold the image to save or share it.',picPc:'Right-click the image to save it.',close:'Close',snd:'Sound on/off',clear:'Done! There are no 10s left',
- share:(n,s,g,name)=>`Bomb Board of the Day, No. ${n}\n${name?name+': ':''}${s}\n${g}\nSame board. Beat me!`},
+ share:(n,s,g,name)=>s?`Bomb Board of the Day, No. ${n}\n${name?name+': ':''}${s}\n${g}\nSame board. Beat me!`:`Bomb Board of the Day, No. ${n}\nSame board for both of us. Play me!`},
 ja:{t:'今日の爆弾パネル',no:(n,d)=>`第${n}回 · ${d}`,lead:'数字を四角く囲んで、合計が10なら爆発。2分で何個消せますか？',go:'2分チャレンジ開始',cont:'続きから',try:'上の爆弾を指で囲んでみてください',
  fine:'1日1回、世界中のみんなが同じパネルに挑戦。',done:'結果を見る',vs:n=>`${n||'友だち'}からの挑戦状`,old:'前のパネルへの挑戦状です。今日のパネルで勝負しましょう。',
  pt:'点',up:(n,d)=>`${n}に +${d} リード`,dn:(n,d)=>`${n}まで −${d}`,ev:n=>`${n}と同点`,fr:'友だち',
@@ -170,9 +173,9 @@ ja:{t:'今日の爆弾パネル',no:(n,d)=>`第${n}回 · ${d}`,lead:'数字を�
  rank:['ウォーミングアップ完了','手が速くなってきました','すばらしい目のつけどころ','暗算王の登場！','信じられない記録です'],
  t0:'開始',t1:'2分',you:'10秒ごとに消した爆弾',riv:n=>`黒い線は${n}`,name:'挑戦状に書く名前',ph:'なくてもOK',send:'友だちに挑戦状を送る',img:'画像',
  next:'次のパネルまで',streak:'連続チャレンジ',days:n=>n+'日',big:n=>`一度に最大${n}個`,
- app:'1日1回では物足りないなら',app2:'iPhoneアプリ「ボムバン」で続ける',get:'入手',copied:'挑戦状をコピーしました。友だちに送ってください。',fail:'コピーできませんでした。もう一度押してください。',
+ app:'ボムバンを入れて<br>もっと遊ぶ',app2:'App Storeで無料',copied:'挑戦状をコピーしました。友だちに送ってください。',fail:'コピーできませんでした。もう一度押してください。',
  pic:'画像を長押しして保存・共有できます。',picPc:'画像を右クリックして保存できます。',close:'閉じる',snd:'サウンドのオン/オフ',clear:'終了！もう10を作れません',
- share:(n,s,g,name)=>`今日の爆弾パネル 第${n}回\n${name?name+' ':''}${s}点\n${g}\n同じパネルで勝負しよう！`}};
+ share:(n,s,g,name)=>s?`今日の爆弾パネル 第${n}回\n${name?name+' ':''}${s}点\n${g}\n同じパネルで勝負しよう！`:`今日の爆弾パネル 第${n}回\n同じパネルで勝負しよう！`}};
 const L=(l=>TX[l]?l:'en')((navigator.language||'en').slice(0,2).toLowerCase()),T=TX[L];
 document.documentElement.lang=L;document.title=T.t;
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -196,7 +199,7 @@ const unhex=h=>{try{return new TextDecoder().decode(new Uint8Array((h.match(/../
 const pack=(day,tl,name)=>`vs-${day}-${tl.map(v=>Math.min(35,v).toString(36)).join('')}-${hex(name||'')}`;
 function readRival(){
   const m=/^#vs-(\d{1,6})-([0-9a-z]{24})-([0-9a-f]{0,80})$/.exec(location.hash);if(!m)return null;
-  const tl=[...m[2]].map(c=>parseInt(c,36)),score=tl.reduce((a,b)=>a+b,0);return score>200?null:{day:+m[1],tl,score,name:unhex(m[3])};
+  const tl=[...m[2]].map(c=>parseInt(c,36)),score=tl.reduce((a,b)=>a+b,0);return !score||score>200?null:{day:+m[1],tl,score,name:unhex(m[3])};
 }
 let rival=readRival(),day=dayNo();
 const vs=()=>rival&&rival.day===day?rival:null,rn=()=>rival.name||T.fr;
@@ -369,12 +372,12 @@ function showResult(){
   const s=total(S),v=vs(),b=twelve(S.tl),rb=v&&twelve(v.tl),mx=Math.max(1,...b,...(rb||[0])),st=mem.get('stat')||{streak:1};
   const say=v?(s>v.score?[T.win(rn(),s-v.score),'win']:s<v.score?[T.lose(rn(),v.score-s),'lose']:[T.tie(rn()),'']):[T.rank[s<30?0:s<60?1:s<95?2:s<130?3:4],''];
   const iOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1),andr=/Android/.test(navigator.userAgent);
-  $('resC').innerHTML=`<div><p class="no"></p><p class="big">${s}<small>${T.pt}</small></p><p class="say ${say[1]}"></p>
+  $('resC').innerHTML=`<div><p class="no"></p><p class="big${andr?'':' cta'}">${s}<small>${T.pt}</small></p><p class="say ${say[1]}"></p>
+  ${andr?'':`<a class="app" href="${STORE}"${iOS?'':' target="_blank" rel="noopener"'}><i><svg aria-hidden="true"><use href="#logo"/></svg></i><span>${T.app}<small>${T.app2}</small></span></a>`}
   <div class="chart"><div class="bars">${b.map((n,i)=>`<div><i style="height:${n/mx*100}%;background:${HEAT(i)}"></i>${rb?`<u style="bottom:calc(${rb[i]/mx*100}% - 1px)"></u>`:''}</div>`).join('')}</div><p><span>${T.you}</span><span id="rvT"></span></p></div></div>
   <div><label class="nm"><span>${T.name}</span><input id="nmI" maxlength="10" autocomplete="off" enterkeyhint="done" placeholder="${T.ph}"></label>
-  <div class="go2"><button class="main" id="shB">${T.send}</button><button id="imB">${T.img}</button></div>
-  <div class="foot"><div><small>${T.next}</small><b id="nx"></b></div><div><small>${T.streak}</small><b>${T.days(st.streak)}</b></div></div>
-  ${andr?'':`<a class="app" href="${STORE}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#logo"/></svg><span><small>${T.app}</small>${T.app2}</span><em>${T.get}</em></a>`}</div>`;
+  <div class="go2${andr?'':' sub'}"><button class="main" id="shB">${T.send}</button><button id="imB">${T.img}</button></div>
+  <div class="foot"><div><small>${T.next}</small><b id="nx"></b></div><div><small>${T.streak}</small><b>${T.days(st.streak)}</b></div></div></div>`;
   document.querySelector('#res .no').textContent=`${T.t} · ${T.no(S.d,dstr())}`;document.querySelector('#res .say').textContent=say[0];
   $('rvT').textContent=v?T.riv(rn()):T.big(S.max);
   $('nmI').value=mem.get('name')||'';$('nmI').oninput=e=>mem.set('name',e.target.value.trim().slice(0,10));$('nmI').onkeydown=e=>{if(e.key==='Enter')e.target.blur()};
@@ -383,10 +386,10 @@ function showResult(){
     const q=dayNo()!==S.d?0:Math.floor(m/1000);$('nx').textContent=`${z(q/3600|0)}:${z((q/60|0)%60)}:${z(q%60)}`};nx();ticking=setInterval(nx,1000);
 }
 const twelve=tl=>Array.from({length:12},(_,i)=>tl[i*2]+tl[i*2+1]);
-const HEAT=i=>{const p=i/11,m=(a,b)=>Math.round(a+(b-a)*p);return `rgb(${m(255,214)},${m(178,32)},${m(61,20)})`};
+const HEAT=()=>'#c9c9c9'; // 막대는 회색 한 가지. 검은색은 설치 버튼과 친구 선에만
 const dstr=()=>new Date().toLocaleDateString(L==='ko'?'ko-KR':L==='ja'?'ja-JP':'en-US',{month:'long',day:'numeric'});
 const myName=()=>($('nmI')&&$('nmI').value.trim().slice(0,10))||'';
-const link=()=>HOME_URL+'#'+pack(S.d,S.tl,myName());
+const link=()=>HOME_URL+(total(S)?'#'+pack(S.d,S.tl,myName()):'');
 const grid=()=>twelve(S.tl).map(n=>n===0?'⬜':n<4?'🟨':n<8?'🟧':n<14?'🟥':'💥').join('');
 async function share(){
   const text=T.share(S.d,total(S),grid(),myName()),url=link();
