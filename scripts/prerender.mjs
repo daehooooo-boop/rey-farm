@@ -25,7 +25,7 @@ const { chromium } = await import("playwright").catch(() =>
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SRC = join(ROOT, "index.html");
 const LANGS = { en: { path: "/", locale: "en_US" }, ko: { path: "/ko/", locale: "ko_KR" } };
-const CATEGORY = { nopo: "TravelApplication", bts: "TravelApplication", name: "EntertainmentApplication", uniggul: "ShoppingApplication", costco: "ShoppingApplication", bomb: "GameApplication", monopix: "MultimediaApplication" };
+const CATEGORY = { nopo: "TravelApplication", bts: "TravelApplication", name: "EntertainmentApplication", uniggul: "ShoppingApplication", costco: "ShoppingApplication", bomb: "GameApplication", monopix: "MultimediaApplication", namu: "GameApplication" };
 
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const replaceBetween = (html, start, end, inner) => {
@@ -197,7 +197,7 @@ ${ko.intro.map(plain).join("\n\n")}
 ## 서비스 (Services)
 ${live.map((s) => `- [${ko.services[s.id].name} (${en.services[s.id].name})](${s.url}): ${ko.services[s.id].desc} / ${en.services[s.id].desc}`).join("\n")}
 
-모든 서비스는 Rey.K가 혼자 기획·디자인·개발했어요. 웹 서비스는 무료이고, 모노픽스(흑백 필름 카메라)와 폭탄덤벼(퍼즐 게임)는 App Store에서 받는 iPhone 앱이에요.
+모든 서비스는 Rey.K가 혼자 기획·디자인·개발했어요. 웹 서비스는 무료이고, 농장시대·폭탄덤벼(퍼즐 게임)와 모노픽스(흑백 필름 카메라)는 App Store에서 받는 iPhone 앱이에요.
 
 ## 페이지
 - [소개 (한국어)](${SITE}/ko/)
