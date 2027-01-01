@@ -34,6 +34,12 @@ reyFarm은 그런 생각과 실행을 이어가는 디지털 농장입니다. �
 - [About (English)](https://reyfarm.app/)
 - [개인정보처리방침 · 고지](https://reyfarm.app/privacy/)
 
+## iPhone 앱 지원 페이지 (FAQ · 문의)
+- [폭탄덤벼 (Bomb Bang)](https://reyfarm.app/bombgame/): 숫자 폭탄을 묶어 합 10을 만드는 iOS 퍼즐 게임 폭탄덤벼의 지원 페이지예요.
+- [모노픽스 (MONOPIX: B&W Film Camera)](https://reyfarm.app/monopix/): 흑백 필름 카메라 iOS 앱 모노픽스(MONOPIX)의 지원 페이지예요.
+- [당신은 축구왕 (Soccer King)](https://reyfarm.app/soccerking/): 키퍼왕, 키커왕, 헤딩왕 세 가지 축구 게임이 든 iOS 게임 당신은 축구왕의 지원 페이지예요.
+- App Store 개발자 페이지: https://apps.apple.com/kr/developer/daeho-kim/id6844026510
+
 ## 연락
 - 이메일: hello@reyfarm.app
 - 위치: 대한민국 서울
