@@ -12,6 +12,7 @@ Rey.K(김대호)가 만든 서비스를 모아 보여 주는 한 페이지 사�
 - `ko/index.html`: 한국어 페이지(`/ko/`)
 - `index.html`의 `<head>` 검색 태그(seo:start ~ seo:end)와 본문
 - `sitemap.xml`, `llms.txt`, `og.png`(공유 미리보기)
+- 앱 지원 페이지(`bombgame/`, `monopix/`, `soccerking/`)의 `<head>` 검색 태그(seo:start ~ seo:end). FAQ는 페이지 본문에서 읽으니 본문만 고치면 돼요. 새 앱 지원 페이지는 `scripts/prerender.mjs`의 `APP_PAGES`에 한 줄 추가
 
 그 밖엔 빌드 과정 없이 Vercel에 그대로 올리면 돼요.
 
